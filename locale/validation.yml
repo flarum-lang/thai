@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute ต้องเป็นจริงหรือเท็จเท่านั้น'
   distinct: ':attribute มีค่าซ้ำกัน'
   exists: ':attribute ที่เลือกไม่ถูกต้อง'
+  file_too_large: ':attribute มีขนาดใหญ่เกินไป'
+  file_upload_failed: ':attribute อัปโหลดล้มเหลว'
   filled: ':attribute ต้องมีค่า'
   in: ':attribute ที่เลือกไม่ถูกต้อง'
   not_in: ':attribute ที่เลือกไม่ถูกต้อง'
