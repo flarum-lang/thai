@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.7 (XXXX-XX-XX)
+------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/thai/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-12-23)
 ------------------
 
